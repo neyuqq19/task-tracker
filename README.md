@@ -1,4 +1,4 @@
-# Task
+# Task Tracker CLI
 A solution for the [task-tracker](https://roadmap.sh/projects/task-tracker) challenge from [roadmap.sh](https://roadmap.sh/dashboard)
 
 This is a command-line interface application for tracking tasks.
